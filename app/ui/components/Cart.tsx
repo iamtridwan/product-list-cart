@@ -1,12 +1,12 @@
 import Image from "next/image";
 import { SingleCart } from "./SingleCart";
-import { useeAppContext } from "@/app/context/AppContext";
+import { useAppContext } from "@/app/context/AppContext";
 
 type Props = {
   setComfirmOrder: () => void;
 };
 export const CartList = ({ setComfirmOrder }: Props) => {
-  const { state } = useeAppContext();
+  const { state } = useAppContext();
   return (
     <div className="w-full md:w-[28%] lg:w-[25%] bg-white rounded-md shadow-sm p-6 md:fixed md:top-10 md:right-6 lg:right-12">
       <h2 className="font-bold text-2xl text-[hsl(14,_86%,_42%)]">
@@ -34,9 +34,11 @@ export const CartList = ({ setComfirmOrder }: Props) => {
               </p>
             </div>
             <div className="w-full flex items-center gap-2 lg:gap-3 my-6  bg-[hsl(20,_50%,_98%)] rounded-md px-2 lg:px-3 py-4">
-              <img
+              <Image
                 src="/images/icon-carbon-neutral.svg"
                 alt="carbon neutral icon"
+                width={20}
+                height={20}
               />
               <p className="font-normal text-[10px] lg:text-[12px] text-[hsl(12,_20%,_44%)]">
                 This is a <span className="font-bold">carbon neutral</span>{" "}

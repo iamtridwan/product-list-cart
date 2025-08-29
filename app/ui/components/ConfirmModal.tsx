@@ -1,19 +1,21 @@
-import { useeAppContext } from "@/app/context/AppContext";
+import { useAppContext } from "@/app/context/AppContext";
 import Image from "next/image";
 
 type Props = {
   setShowModal: () => void;
 };
 export const ConfirmModal = ({ setShowModal }: Props) => {
-  const { state, dispatch } = useeAppContext();
+  const { state, dispatch } = useAppContext();
 
   return (
     <div className="bg-black/40 w-full h-screen fixed top-0 left-0 flex items-center justify-center">
       <div className="bg-white mb-4 rounded-md p-4 md:p-6 w-[90%] md:w-[50%] lg:w-[30%]">
-        <img
+        <Image
           src="/images/icon-order-confirmed.svg"
           alt="confirmed order icon"
           className="w-8 h-8 mb-4"
+          width={20}
+          height={20}
         />
         <h3 className="text-3xl mb-2 text-[hsl(14,_65%,_9%)] font-bold">Order Confirmed</h3>
         <p className="text-[12px] font-normal text-[hsl(12,_20%,_44%)]">We hope you enjoy your food!</p>

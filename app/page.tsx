@@ -2,13 +2,13 @@
 
 import { ImageCard } from "./ui/components/ImageCard";
 import { CartList } from "./ui/components/Cart";
-import { useeAppContext } from "./context/AppContext";
+import { useAppContext } from "./context/AppContext";
 import { useState } from "react";
 import { ConfirmModal } from "./ui/components/ConfirmModal";
 import { ScrollToBottom } from "./ui/components/ScrollToBottom";
 
 export default function Home() {
-  const { state, dispatch } = useeAppContext();
+  const { state, dispatch } = useAppContext();
   const [showModal, setShowModal] = useState(false);
 
   return (

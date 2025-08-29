@@ -1,5 +1,6 @@
 import { Cart } from "@/app/lib/definitions";
-import { useeAppContext } from "@/app/context/AppContext";
+import { useAppContext } from "@/app/context/AppContext";
+import Image from "next/image";
 
 type Props = {
   cartItem: Cart;
@@ -7,7 +8,7 @@ type Props = {
 };
 
 export const SingleCart = ({ cartItem }: Props) => {
-  const { dispatch } = useeAppContext();
+  const { dispatch } = useAppContext();
 
   return (
     <div className="w-full mb-3 flex items-center justify-between pb-3 border-b-1 border-b-[hsl(7,_20%,_60%)]/20">
@@ -34,7 +35,7 @@ export const SingleCart = ({ cartItem }: Props) => {
         }
         className="rounded-full w-4 h-4 flex items-center justify-center hover:cursor-pointer border-2 border-[hsl(7,_20%,_60%)] p-0.5"
       >
-        <img src="/images/icon-remove-item.svg" alt="remove icon" />
+        <Image src="/images/icon-remove-item.svg" alt="remove icon" width={18} height={18} />
       </button>
     </div>
   );

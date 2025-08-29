@@ -2,7 +2,7 @@
 
 import { Cake } from "@/app/lib/definitions";
 import Image from "next/image";
-import { useeAppContext } from "@/app/context/AppContext";
+import { useAppContext } from "@/app/context/AppContext";
 
 type Props = {
   cake: Cake;
@@ -11,7 +11,7 @@ type Props = {
 };
 
 export const ImageCard = ({ cake, setCake }: Props) => {
-  const { dispatch } = useeAppContext();
+  const { dispatch } = useAppContext();
 
   return (
     <div className={`relative rounded-md mb-8 w-full`}>
@@ -47,7 +47,7 @@ export const ImageCard = ({ cake, setCake }: Props) => {
           }}
           className="absolute top-[64%] md:top-[64%] lg:top-[65%] hover:border-2 hover:border-[hsl(14,_86%,_42%)] hover:cursor-pointer hover:text-[hsl(14,_86%,_42%)] text-[hsl(12,_20%,_44%)] bg-[hsl(20,_50%,_98%)] rounded-full border-2 border-[hsl(7,_20%,_60%)] px-[10px] py-[8px] left-[20%] w-[60%] flex items-center justify-center gap-3"
         >
-          <img src="/images/icon-add-to-cart.svg" alt="cart icon" />
+          <Image src="/images/icon-add-to-cart.svg" alt="cart icon" width={20} height={20} />
           <p>Add to Cart</p>
         </button>
       )}

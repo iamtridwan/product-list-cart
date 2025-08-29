@@ -121,4 +121,4 @@ export const AppProvider = ({ children }: { children: ReactNode }) => {
   );
 };
 
-export const useeAppContext = () => useContext(AppContext);
+export const useAppContext = () => useContext(AppContext);
