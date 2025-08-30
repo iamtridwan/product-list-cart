@@ -84,5 +84,5 @@ This project is licensed under the MIT License.
 For support or collaboration, reach out via [GitHub Issues](https://github.com/iamtridwan/product-list-cart/issues) or contact [iamtridwan](https://github.com/iamtridwan).
 
 ---
-
+Big thanks to the folks at [Frontend Mentor](https://www.frontendmentor.io/home)
 Made with ❤️ by [iamtridwan](https://github.com/iamtridwan)
