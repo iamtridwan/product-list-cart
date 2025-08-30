@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Product List & Cart App
+
+A modern, responsive web application for browsing desserts and managing a shopping cart, built with Next.js and TypeScript.
+
+## Features
+
+- Browse a selection of desserts with images and details
+- Add items to cart and view cart summary
+- Confirm orders with a modal dialog
+- Responsive design for desktop, tablet, and mobile
+- Smooth scroll-to-bottom interaction
+- State management using React Context API
+
+## Tech Stack
+
+- [Next.js](https://nextjs.org/)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- Context API for state management
 
 ## Getting Started
 
-First, run the development server:
+1. **Clone the repository:**
+   ```powershell
+   git clone https://github.com/iamtridwan/product-list-cart.git
+   cd product-list-cart
+   ```
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+2. **Install dependencies:**
+   ```powershell
+   npm install
+   ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+3. **Run the development server:**
+   ```powershell
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/` — Main application code
+  - `ui/components/` — Reusable UI components (Cart, ImageCard, Modal, etc.)
+  - `context/` — App-wide state management
+  - `lib/` — Data definitions and placeholder data
+  - `fonts/` — Custom fonts
+- `public/images/` — Dessert images and icons
+- `globals.css` — Global styles
 
-## Learn More
+## Customization
 
-To learn more about Next.js, take a look at the following resources:
+- Add or update dessert data in `app/lib/placeholder-data.ts`
+- Modify UI components in `app/ui/components/`
+- Update global styles in `app/globals.css`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Troubleshooting
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- If you encounter issues with dependencies, try deleting `node_modules` and running `npm install` again.
+- For CSS issues, ensure Tailwind CSS is properly configured in `postcss.config.mjs` and `globals.css`.
+- If images are not loading, check the paths in `public/images/`.
 
-## Deploy on Vercel
+## Contributing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Contributions are welcome! To contribute:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Fork the repository
+2. Create a new branch (`git checkout -b feature/your-feature`)
+3. Commit your changes
+4. Push to your branch and open a Pull Request
+
+Please follow the existing code style and add tests where appropriate.
+
+## Issues & Feedback
+
+If you find a bug or have a feature request, please open an issue on GitHub. For questions, feel free to start a discussion.
+
+## License
+
+This project is licensed under the MIT License.
+
+## Contact
+
+For support or collaboration, reach out via [GitHub Issues](https://github.com/iamtridwan/product-list-cart/issues) or contact [iamtridwan](https://github.com/iamtridwan).
+
+---
+
+Made with ❤️ by [iamtridwan](https://github.com/iamtridwan)
